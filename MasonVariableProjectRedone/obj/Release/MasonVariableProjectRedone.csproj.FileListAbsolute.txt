@@ -1,0 +1,8 @@
+C:\mason unity\MasonVariableProjectRedone\MasonVariableProjectRedone\bin\Release\MasonVariableProjectRedone.exe.config
+C:\mason unity\MasonVariableProjectRedone\MasonVariableProjectRedone\bin\Release\MasonVariableProjectRedone.exe
+C:\mason unity\MasonVariableProjectRedone\MasonVariableProjectRedone\bin\Release\MasonVariableProjectRedone.pdb
+C:\mason unity\MasonVariableProjectRedone\MasonVariableProjectRedone\obj\Release\MasonVariableProjectRedone.csproj.AssemblyReference.cache
+C:\mason unity\MasonVariableProjectRedone\MasonVariableProjectRedone\obj\Release\MasonVariableProjectRedone.csproj.CoreCompileInputs.cache
+C:\mason unity\MasonVariableProjectRedone\MasonVariableProjectRedone\obj\Release\MasonVariableProjectRedone.exe
+C:\mason unity\MasonVariableProjectRedone\MasonVariableProjectRedone\obj\Release\MasonVariableProjectRedone.pdb
+C:\mason unity\MasonVariableProjectRedone\MasonVariableProjectRedone\obj\Release\MasonVariableProjectRedone.exe.config
